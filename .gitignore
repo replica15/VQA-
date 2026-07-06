@@ -1,0 +1,5 @@
+data/
+code/checkpoints/
+__pycache__/
+*.pyc
+.idea/

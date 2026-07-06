@@ -1,0 +1,6 @@
+{
+  "fusion": "attention",
+  "accuracy": 40.61832296108307,
+  "per_type": {
+    "other": {
+      "correct": 

@@ -1,0 +1,20 @@
+{
+  "accuracy": 39.832240126146466,
+  "per_type": {
+    "other": {
+      "correct": 34309,
+      "total": 105679,
+      "accuracy": 32.46529584874951
+    },
+    "yes/no": {
+      "correct": 42484,
+      "total": 80541,
+      "accuracy": 52.74828969096485
+    },
+    "number": {
+      "correct": 8589,
+      "total": 28134,
+      "accuracy": 30.52889741949243
+    }
+  }
+}
